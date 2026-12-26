@@ -25,3 +25,20 @@ Oh, and here is the inspiration:
 
 # Bill of Materials 
 
+- 10 LEDs - 
+  - 4 Yellow $0.32 https://www.digikey.com/en/products/detail/lumimax-optoelectronic-technology/LEDDC-3YEL/26680698?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAG4B2aWehA9lANrgDMAHAKwsAMIAuoQA4AuUECAC%2BYoA 
+  - 3 Red $0.24 https://www.digikey.com/en/products/detail/lumimax-optoelectronic-technology/LEDDC-3RED/26680587?s=N4IgjCBcoMwOxVAYygMwIYBsDOBTANCAPZQDaIMAnAKwBMYlIAuoQA4AuUIAyuwE4BLAHYBzEAF9CAFgBsiECkgYcBYmXBwADDBlyWIDl16DREwjMbQFaLHkIlI5KWDAAOSgn2HIPfsLHikiC06pi4ACYABMzm8gLhXAC0YJoQbJw%2BIIQAjuwAnlwwWSD5rLhc6NgogUA 
+  - 3 Green $0.24 https://www.digikey.com/en/products/detail/lumimax-optoelectronic-technology/LEDDC-3GRE/26680742?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAG4B2aWehA9lANrgDMAHAKwsAMIAuoQA4AuUECAC%2BYoA $0.24
+- 1 Potentiometer 50K Ohms $2.19 https://www.digikey.com/en/products/detail/vishay-sfernice/T93YA503KT20/1587723?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANohJwAEA1gPIAWAtviALqkAOALlBABVAHYBLfk0wBZQtnwBXAE6EQAX3WkYVEABUAnAGYAmgEFu6oA
+- 1 CD4017BE Decade Counter $1.39 https://www.digikey.com/en/products/detail/texas-instruments/CD4017BE/67253?s=N4IgTCBcDaIMYBMAsAGAjAdgEIFEQF0BfIA
+- 1 NE555P Timer $0.74 https://www.digikey.com/en/products/detail/texas-instruments/NE555P/277057?s=N4IgTCBcDaIHIFECsKAKIC6BfIA
+- Resistors
+  - 1 470 Ohm $1.95 https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/MBB0207VD4700BC100/28262072?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYwB2MATgAYQBdAgBwBcoQBldgJwCWAOwDmIAL4EALPGghkkdNnxFSIWlICs8FiA5deg0RIIAmegA5NCPZ0ggAqkIHsA8igCyONFgCufHBACXy5XAAsAWywgkAi0AA8uKSpGAgjhJJSJSRBTNQCsASx2Qj5mcSA
+  - 1 1k Ohm $1.95 https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/MBB0207VD1001BC100/7350409?s=N4IgjCBcoEwAwA4CsVQGMoDMCGAbAzgKYA0IA9lANrgAEA1gPIAWAtviALqkAOALlCACqAOwCWvBpgCyhbPgCuAJ0IgAvqQC0AFlQgMkHARIgAbsKx4ipCpGoBmMEgDscTj36QQa1aqA
+- Capacitors
+  - 1 uF Electrolytic Capacitor $0.07 https://www.digikey.com/en/products/detail/lumimax-optoelectronic-technology/AEC1M50V0511/18099831?s=N4IgjCBcpgbFoDGUBmBDANgZwKYBoQB7KAbRAGYBOAJnOoAYQBdAgBwBcoQBldgJwCWAOwDmIAL4EALPGghkkdNnxFS4cgA56G5m06Qe-YWMkhYlBPNSZcBYpDJSwYDZQDsukBy69BoiQQArNqWCkq2qg4gGlKunt4GvsYBIAxSFnIJIACqQgLsAPIoALI4aFgArnw4IAQVXACtAGK1IAC2aAAeXBAEbcI9EqbUauwAFnyEFSJjAARjhBg4szhLiPyLAJ7sAoiziGisiPmEfFjM4kA
+  - 1 0.01uF Ceramic Capacitor $0.31 https://www.digikey.com/en/products/detail/vishay-beyschlag-draloric-bc-components/D103M29Z5UH6UJ5R/2830060?s=N4IgjCBcoCwGxVAYygMwIYBsDOBTANCAPZQDa4A7BQMwAMIAuoQA4AuUIAyqwE4CWAOwDmIAL6EArLQAciECkgYcBYmXDUKMCExBsO3fsLGEATLRgBOOQqV5CJSOVoA6WmAAEAVoBijFu0gQAFUBPlYAeVQAWVx0bABXHlxjEABaCGh5NCw7VUcQCQQGUXEQEzVWAAseInihSvdKokxcdyRcHnQAWz4kNvRmJDCiHmxGUSA
+- 1 2 pin connector $0.75 https://www.digikey.com/en/products/detail/3m/929647-02-02-EU/3832989?s=N4IgjCBcoGwJxVAYygMwIYBsDOBTANCAPZQDaIALGGABxwDsIAuoQA4AuUIAyuwE4BLAHYBzEAF9CNGohApIGHAWJlwAJjABmNTGZtOkHv2FjJIOAAZZ8xXkIlI5TXBgwArHpAcuvQaImEbmBq1mhYdiqOIJr0Wm6ant6GviYB4PSWoQrhyg7kDDqJBkZ%2BpoQAtCHQclD8AK65qh5MZuUI1fL1jVEJhBAtFRAdYUr2qmAILWZV5GoABKzCc0hEQkK4SOxEfMziQA
+- 5 PCBs $8.10 from JLCPCB with Gerbers before shipping
+
+Around $20 before shipping for everything
